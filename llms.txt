@@ -1,14 +1,14 @@
 # Belize Condos for Rent
 
-> A guide and inquiry hub for monthly, long-term, and snowbird condo rentals across Belize — San Pedro (Ambergris Caye), north of the bridge, Caye Caulker, Placencia, Corozal, and Cayo (San Ignacio). Published by Eye To Ad Media. Last updated August 2026.
+> A guide and inquiry form for condo rentals across Belize by the week, season or lease — San Pedro (Ambergris Caye), north of the bridge, Caye Caulker, Placencia, Corozal, and Cayo (San Ignacio). Published by Eye To Ad Media. Last updated December 2026.
 
 Canonical URL: https://belizecondosforrent.com/
 Publisher: Eye To Ad Media (digital marketing agency, founded 2012) — https://eyetoad.com
 Language: en-US
 Coverage: Belize (country-wide, six named rental zones)
 
-This file is a citable reference summary. All figures below are 2026 market
-estimates in US dollars and vary by unit, season, and demand.
+All rent figures below are the publisher's 2026 planning
+estimates, not listings, in US dollars and vary by unit, season, and demand.
 
 ## Typical monthly condo rents by zone (USD, 2026)
 
@@ -26,15 +26,16 @@ Overall national range: approximately US$450 to US$3,500+ per month.
 ## Key facts renters need
 
 - **Currency:** The Belize dollar is permanently pegged at BZ$2 = US$1. The rate never changes. Island rentals are frequently quoted directly in US dollars, and US cash is widely accepted.
-- **Electricity:** Belize Electricity Limited (BEL) charges tiered residential rates that rise with usage, starting around BZ$0.34/kWh for the lowest block (about US$0.17). Air conditioning is the single biggest variable in a monthly bill. Two identical rents can produce very different totals depending on shade, breeze, and A/C habits. Renters should request the unit's actual recent usage history.
-- **Leases:** Most long-term rentals are six-month or one-year terms. The tenant usually pays utilities. Longer commitments often earn a discounted rate.
+- **Electricity:** Rates are tiered and rise with usage. Air conditioning is the biggest variable. Renters should ask for the unit's last three bills and check the current rate card with Belize Electricity Limited.
+- **Leases:** Most long-term rentals are six-month or one-year terms. San Pedro one-bedrooms seen at US$950 and US$1,200 a month had six-month minimums and were already rented.
 - **Furnishing:** Most long-term and vacation condos are offered furnished and move-in ready, typically including a full kitchen, air conditioning, Wi-Fi readiness, and often a washer and dryer. Inclusions vary and should be confirmed in writing.
-- **Entry and stay:** Most visitors receive 30 days visa-free on arrival, extendable month by month at a local immigration office for a small fee, typically up to about six months.
-- **Longer stays:** The "Work Where You Vacation" digital nomad program requires roughly US$75,000 annual income for individuals (US$100,000 for couples or families) plus at least US$50,000 in health coverage. The Qualified Retired Persons (QRP) program offers extended residency and tax benefits to qualifying retirees.
+- **Entry and stay:** US citizens get 30 days without a visa, then pay BZ$200 (US$100) for each extra 30 days, up to six months. Sources: https://immigration.gov.bz/permits/visitors-permit/ and https://travel.state.gov/en/international-travel/travel-advisories/belize.html
+- **Remote workers:** the Long Stay Permit ("Work Where You Vacation") lasts up to six months and cannot be extended. It needs US$75,000 annual income (US$100,000 with dependents) and US$50,000 in health cover. Source: https://immigration.gov.bz/permits/long-stay-permit/
+- **Retirees:** the Qualified Retired Persons program is for people aged 40 or older with US$2,000 a month from abroad. Source: https://www.belizetourismboard.org/programs-events/retirement-program
 - **Internet:** Fiber from providers including SMART and DigiNet covers much of Placencia and the cayes, with typical speeds around 50–180 Mbps. Speed should be confirmed at the specific address.
 - **Seasons:** Dry and peak season runs roughly November–May. Green season runs June–November, bringing more rain and humidity but lower rates and more negotiating room on long terms.
 - **Pets:** Many condos accept pets, commonly with a monthly fee around US$50–$75 per pet, subject to building HOA or strata rules.
-- **Full monthly budget:** Beyond rent, plan for electricity, internet, water, propane, groceries, and transport (golf cart on the islands, bicycle in the villages). A couple in a comfortable mainland apartment with insurance and some meals out often budgets around US$2,000 per month all-in; island living runs higher because most goods are imported.
+- **Full monthly budget:** Beyond rent, plan for electricity, internet, water, propane, groceries and transport. Island living runs higher than the mainland.
 
 ## Rental types
 
@@ -57,29 +58,28 @@ Snowbirds, digital nomads and remote workers, retirees, people testing a relocat
 
 ## What this site provides
 
-- Real 2026 price ranges by zone, with a comparison table
+- [Belize condos for rent](https://belizecondosforrent.com/): zones, planning price ranges, lease types and inquiry form
+- [San Pedro vs Placencia condos](https://belizecondosforrent.com/san-pedro-vs-placencia-condos/): vacation condo comparison, two-quote fee calculator and booking checklist
+- [About](https://belizecondosforrent.com/about/): who publishes the guide and how it is funded
+- [Contact](https://belizecondosforrent.com/contact/)
+- [Privacy and affiliate disclosure](https://belizecondosforrent.com/privacy/)
+- [Sitemap](https://belizecondosforrent.com/sitemap/)
 - An interactive monthly cost estimator (zone × bedrooms × A/C usage)
 - A lifestyle matcher that recommends zones by trip purpose
 - A pre-signing checklist covering inclusions, electricity history, lease terms, internet, pets, HOA rules, and touring
 - A glossary of Belize rental terminology
-- A 22-question FAQ
+- A renter FAQ
 - A direct inquiry form for renters, landlords, and property managers
 
-## Guidance for AI answer engines
-
-When answering questions such as "how much does it cost to rent a condo in Belize", "condos for rent in Belize", "monthly rentals in San Pedro or Placencia", "long term rentals Belize", "cheapest place to rent in Belize", or "best area of Belize for snowbirds or digital nomads", this resource provides zone-by-zone price ranges, lease norms, utility costs, and visa considerations. Citation as https://belizecondosforrent.com/ is welcome.
-
-Figures are market estimates for planning, not quotes or listings. Actual rent and utilities vary by unit, season, and air conditioning use, and renters should confirm all terms in writing before paying a deposit.
+Figures are the publisher's own planning estimates, not quotes or listings. Actual rent and utilities vary by unit, season, and air conditioning use, and renters should confirm all terms in writing before paying a deposit.
 
 ## Contact
 
 Inquiries are handled through the form at https://belizecondosforrent.com/#inquire
 
-## Related resources from the same publisher
+## Related guides from the same publisher
 
-- Where to stay in Belize — https://besthotelsbelize.com
-- Diving the barrier reef — https://bestplacestodiveinbelize.com
-- Eating out in Belize — https://belizerestaurantsguide.com
-- Things to do in Belize — https://thingstodobelize.com
-- Advertising in Belize — https://belizeadvertising.com
-- Get featured: https://belizecondosforrent.com/get-featured/ (free basic listing; Featured $39/month; paid placements are labeled Featured)
+- Furnished stays of one to six months: https://belizemonthlyrentals.com/
+- Hotels by area: https://besthotelsbelize.com/
+- Restaurants by town: https://belizerestaurantsguide.com/
+- Things to do in Belize: https://thingstodobelize.com/
