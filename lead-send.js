@@ -1,8 +1,5 @@
-/* Eye To Ad lead router v2 (2026-11-09). Every form on this site posts to our own lead server
-   (clients.eyetoad.com/lead/send.php), which saves the lead first and then emails the alert.
-   No third-party form service (FormSubmit / EmailJS) is used any more. Covers: fetch() calls the page
-   already makes to FormSubmit/EmailJS, emailjs.sendForm(), and plain <form action> posts.
-   Honeypot: a filled _honey field is silently dropped. Details travel in the POST body only. */
+/* Lead router v3 (2026-12-24). Every form on this site posts to our own lead server, which saves the
+   request first and then sends the alert. Details travel in the POST body only. */
 (function () {
   "use strict";
   if (window.__etaLeadRouter) { return; }
@@ -18,6 +15,7 @@
     fd.append("page", location.pathname.slice(0, 300));
     fd.append("_t", String(shown));
     if (!fd.has("_subject")) { fd.append("_subject", "New lead - " + SITE); }
+    if (/[?&]leadtest=1\b/.test(location.search)) { fd.set("_subject", "[TEST] " + fd.get("_subject")); }
     try {
       var q = new URLSearchParams(location.search);
       ["utm_source", "utm_medium", "utm_campaign", "gclid"].forEach(function (k) {
@@ -78,8 +76,10 @@
   if (fetchOrig) {
     window.fetch = function (url, opts) {
       var u = typeof url === "string" ? url : (url && url.url) || "";
-      var isForm = /formsubmit\.co\/ajax\//i.test(u) || /api\.emailjs\.com\/api\/v1\.0\/email\/send/i.test(u);
+      var isForm = u.indexOf(LEAD) === 0 || /api\.emailjs\.com\/api\/v1\.0\/email\/send/i.test(u);
       if (!isForm || !opts || String(opts.method || "GET").toUpperCase() !== "POST") { return fetchOrig(url, opts); }
+      // Forms that already build a complete lead themselves go straight through.
+      if (typeof FormData !== "undefined" && opts.body instanceof FormData && opts.body.has("site")) { return fetchOrig(LEAD, opts); }
       var fd = toFormData(opts.body);
       return sendToLeadServer(fd).then(function (res) {
         if (/emailjs/i.test(u)) { return resp(200, "OK"); }
@@ -115,7 +115,7 @@
     var f = e.target;
     if (!f || e.defaultPrevented || !(f instanceof HTMLFormElement) || !fetchOrig) { return; }
     var a = String(f.getAttribute("action") || "");
-    if (!/formsubmit\.co|clients\.eyetoad\.com\/lead\/send\.php/i.test(a)) { return; }
+    if (a.indexOf(LEAD) !== 0) { return; }
     e.preventDefault();
     var fd = new FormData(f);
     var next = fd.get("_next");
